@@ -124,7 +124,7 @@ const Manager = () => {
         m-auto h-[310px] w-[310px] rounded-full bg-green-400 opacity-20 
         blur-[100px]"></div></div>
 
-            <div className="mycontainer">
+            <div className="mycontainer ">
                 <h1 className="text-4xl font-bold text-center">
                     <span className="text-green-500">&lt;</span>
                     Pass
@@ -162,7 +162,7 @@ const Manager = () => {
                                 value={form.password}
                                 onChange={handleChange}
                                 placeholder='Enter Password'
-                                className="rounded-full border border-green-500 w-full p-4 py-1"
+                                className="rounded-full border border-green-500 w-full p-4 py-1 min-w-xs"
                                 type="password"
                                 name='password'
                                 id='password'
@@ -223,7 +223,7 @@ const Manager = () => {
                                         </td>
                                         <td className="py-2 border border-white text-center">
                                             <div className="flex items-center justify-center">
-                                                <span>{item.password}</span>
+                                                <span>{"*".repeat(item.password.length)}</span>
                                                 <div className="size-7 cursor-pointer" onClick={() => { copyText(item.password) }}>
                                                     <VscCopy
                                                         style={{ "width": "23px", "height": "23px", "paddingTop": "3px", "paddingLeft": "3px" }}
