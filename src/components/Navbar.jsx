@@ -19,10 +19,14 @@ const Navbar = () => {
           </li>
         </ul> */}
 
-        <button className="bg-green-700 text-white my-5 rounded-full flex items-center justify-center ring-white ring-1">
+        <a href="https://github.com/amankhare12" target="_blank">
+        <button 
+          className="bg-green-700 text-white my-5 rounded-full flex items-center justify-center ring-white ring-1 cursor-pointer"
+        >
           <img className="invert w-9 p-1" src="icons/github.svg" alt="github logo" />
           <span className="font-bold px-2">GitHub</span>
         </button>
+        </a>
       </div>
     </nav>
   )
